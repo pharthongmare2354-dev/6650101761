@@ -1,0 +1,6 @@
+{
+  "name": "Proof Note Manager",
+  "description": "An internal standalone tool designed to resolve delivery disputes inside logistics and warehousing teams through real-time proof-of-delivery logging and acknowledgment tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
